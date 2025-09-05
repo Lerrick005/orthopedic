@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us | OrthoCare+ Kenya</title>
+    <meta name="description" content="Get in touch with OrthoCare+ Kenya for appointments and inquiries in Nairobi.">
+   
+    <!-- Favicon -->
+    <link rel="icon" href="assets/img/favicon.webp" type="image/webp">
+   
+    <!-- SEO Meta Tags -->
+    <meta name="robots" content="index, follow">
+   
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+   
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous">
+   
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="main.css">
+   
+    <!-- Contact CSS -->
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <!-- Accessibility Skip Link -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar" role="navigation" aria-label="Main navigation">
+                <a href="index.html" class="logo">
+                    <img src="logo.png" alt="OrthoCare+ Kenya Logo" loading="lazy" width="180" height="60">
+                </a>
+               
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="results.html">Results</a></li>
+                    <li><a href="testimonials.html">Testimonials</a></li>
+                    <li><a href="contact.html" class="active">Contact</a></li>
+                    <li><a href="appointment.html" class="nav-cta">Book Now</a></li>
+                </ul>
+               
+                <button class="mobile-menu-btn" aria-label="Toggle mobile menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main id="main-content">
+        <!-- Contact Section -->
+        <section class="section">
+            <div class="container">
+                <div class="flex-row">
+                    <div class="flex-col">
+                        <div class="contact-info-card">
+                            <h2>Get In Touch</h2>
+                           
+                            <div class="contact-method">
+                                <i class="fas fa-map-marker-alt"></i>
+                                <div>
+                                    <h3>Location</h3>
+                                    <p>123 Kenyatta Ave, Nairobi, Kenya</p>
+                                </div>
+                            </div>
+                           
+                            <div class="contact-method">
+                                <i class="fas fa-phone-alt"></i>
+                                <div>
+                                    <h3>Phone</h3>
+                                    <p><a href="tel:+254712345678">+254 712 345 678</a></p>
+                                    <p class="small-text">For emergencies, call our 24/7 line: <a href="tel:+254711361873">+254 711 361 873</a></p>
+                                </div>
+                            </div>
+                           
+                            <div class="contact-method">
+                                <i class="fas fa-envelope"></i>
+                                <div>
+                                    <h3>Email</h3>
+                                    <p><a href="mailto:info@orthocare.ke">info@orthocare.ke</a></p>
+                                </div>
+                            </div>
+                           
+                            <div class="contact-method">
+                                <i class="fas fa-sms"></i>
+                                <div>
+                                    <h3>SMS</h3>
+                                    <p><a href="sms:+254712345678?body=Hi%20Dr.%20Muteti,%20I%20would%20like%20to%20inquire%20about%20an%20appointment" class="sms-link" rel="noopener" aria-label="Send us an SMS">Send us a text message</a></p>
+                                </div>
+                            </div>
+                           
+                            <div class="contact-method">
+                                <i class="fas fa-clock"></i>
+                                <div>
+                                    <h3>Hours</h3>
+                                    <p>Mon-Fri: 8:00 AM - 5:00 PM</p>
+                                </div>
+                            </div>
+                           
+                            <div class="social-links">
+                                <a href="https://www.facebook.com/orthocareplus" aria-label="Facebook" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+                                <a href="https://www.instagram.com/orthocareplus" aria-label="Instagram" rel="noopener"><i class="fab fa-instagram"></i></a>
+                                <a href="https://wa.me/1234567890?text=Hi%2C%20Dr.%20Muteti%2C%20I%20would%20like%20to%20book%20an%20appointment" aria-label="WhatsApp" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+                                <a href="https://www.linkedin.com/company/orthocareplus" aria-label="LinkedIn" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+                            </div>
+                        </div>
+                    </div>
+                   
+                    <div class="flex-col">
+                        <div class="contact-form-container">
+                            <h2>Send Us a Message</h2>
+                            <form id="contactForm" action="/submit-contact" method="POST" aria-label="Contact form">
+                                <div class="form-group">
+                                    <label for="name">Full Name *</label>
+                                    <input type="text" id="name" name="name" class="form-control" required aria-required="true">
+                                </div>
+                               
+                                <div class="form-row">
+                                    <div class="form-group">
+                                        <label for="email">Email</label>
+                                        <input type="email" id="email" name="email" class="form-control">
+                                    </div>
+                                   
+                                    <div class="form-group">
+                                        <label for="phone">Phone *</label>
+                                        <input type="tel" id="phone" name="phone" class="form-control" required aria-required="true">
+                                    </div>
+                                </div>
+                               
+                                <div class="form-group">
+                                    <label for="subject">Subject *</label>
+                                    <select id="subject" name="subject" class="form-control" required aria-required="true">
+                                        <option value="">Select a subject</option>
+                                        <option value="appointment">Appointment Inquiry</option>
+                                        <option value="billing">Billing Question</option>
+                                        <option value="medical">Medical Question</option>
+                                        <option value="feedback">Feedback/Suggestion</option>
+                                        <option value="other">Other</option>
+                                    </select>
+                                </div>
+                               
+                                <div class="form-group">
+                                    <label for="message">Message *</label>
+                                    <textarea id="message" name="message" class="form-control" rows="5" required aria-required="true"></textarea>
+                                </div>
+                               
+                                <div class="text-center">
+                                    <button type="submit" class="btn btn-primary">Send Message</button>
+                                </div>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Map Section -->
+        <section class="map-section">
+            <iframe
+                id="clinicMap"
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.8150410541246!2d36.80419671475395!3d-1.3011048990421396!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x182f108f4a53b7f7%3A0x4c92d763e55c14c6!2sKenyatta%20National%20Hospital!5e0!3m2!1sen!2ske!4v1696451234567!5m2!1sen!2ske"
+                width="100%"
+                height="400"
+                style="border:0;"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade">
+            </iframe>
+        </section>
+
+        <!-- FAQ Section -->
+        <section class="section bg-light">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Frequently Asked Questions</h2>
+                    <p>Quick answers to common questions</p>
+                </div>
+               
+                <div class="faq-accordion">
+                    <!-- FAQ Item 1 -->
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq1">
+                            <span>What insurance plans do you accept?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="faq1">
+                            <p>We accept most major insurance plans in Kenya. Please contact our office with your insurance information, and we'll verify your coverage before your visit.</p>
+                        </div>
+                    </div>
+                   
+                    <!-- FAQ Item 2 -->
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="faq2">
+                            <span>How soon can I get an appointment?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="faq2">
+                            <p>We typically can schedule new patients within 1-2 weeks. Urgent cases are seen within 24-48 hours. You can check real-time availability using our online booking system or send us an SMS.</p>
+                        </div>
+                    </div>
+                </div>
+               
+                <div class="text-center mt-4">
+                    <a href="faqs.html" class="btn btn-outline">View All FAQs</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Section -->
+        <section class="section cta-section bg-primary text-white">
+            <div class="container">
+                <div class="flex-row">
+                    <div class="flex-col">
+                        <h2>Ready to Start Your Recovery?</h2>
+                        <p>Contact us today to schedule your consultation in Nairobi</p>
+                    </div>
+                    <div class="flex-col">
+                        <div class="cta-buttons">
+                            <a href="appointment.html" class="btn btn-light">Book Online</a>
+                            <a href="tel:+254712345678" class="btn btn-outline-light">Call Now</a>
+                            <a href="sms:+254712345678?body=Hi%20Dr.%20Muteti,%20I%20would%20like%20to%20inquire%20about%20an%20appointment" class="btn btn-outline-light sms-link" rel="noopener" aria-label="Send us an SMS">Text Now</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="footer">
+            <div class="container">
+                <div class="footer-grid">
+                    <div class="footer-col">
+                        <img src="logo.png" alt="OrthoCare+ Kenya Logo" loading="lazy" width="180" height="60" class="footer-logo">
+                        <p>Advanced orthopedic care in Nairobi, restoring mobility and quality of life.</p>
+                        <div class="social-links">
+                            <a href="https://www.facebook.com/orthocareplus" aria-label="Facebook" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.instagram.com/orthocareplus" aria-label="Instagram" rel="noopener"><i class="fab fa-instagram"></i></a>
+                            <a href="https://wa.me/1234567890?text=Hi%2C%20Dr.%20Muteti%2C%20I%20would%20like%20to%20book%20an%20appointment" aria-label="WhatsApp" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+                            <a href="https://www.linkedin.com/company/orthocareplus" aria-label="LinkedIn" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+                        </div>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="index.html">Home</a></li>
+                            <li><a href="about.html">About Dr. Muteti</a></li>
+                            <li><a href="services.html">Our Services</a></li>
+                            <li><a href="results.html">Before & After</a></li>
+                            <li><a href="testimonials.html">Patient Stories</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Services</h3>
+                        <ul>
+                            <li><a href="services.html#joint-replacement">Joint Replacement</a></li>
+                            <li><a href="services.html#spinal-surgery">Spinal Surgery</a></li>
+                            <li><a href="services.html#sports-medicine">Sports Medicine</a></li>
+                            <li><a href="services.html#trauma-care">Trauma Care</a></li>
+                            <li><a href="services.html#hand-surgery">Hand Surgery</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-col">
+                        <h3>Contact Us</h3>
+                        <ul class="contact-info">
+                            <li><i class="fas fa-map-marker-alt"></i> 123 Kenyatta Ave, Nairobi, Kenya</li>
+                            <li><i class="fas fa-phone"></i> <a href="tel:+254712345678">+254 712 345 678</a></li>
+                            <li><i class="fas fa-envelope"></i> <a href="mailto:info@orthocare.ke">info@orthocare.ke</a></li>
+                            <li><i class="fas fa-sms"></i> <a href="sms:+254712345678?body=Hi%20Dr.%20Muteti,%20I%20would%20like%20to%20inquire%20about%20an%20appointment" class="sms-link" rel="noopener" aria-label="Send us an SMS">+254 712 345 678 (SMS)</a></li>
+                            <li><i class="fas fa-clock"></i> Mon-Fri: 8:00 AM - 5:00 PM</li>
+                        </ul>
+                    </div>
+                </div>
+                <div class="footer-bottom">
+                    <p>&copy; 2025 OrthoCare+ Kenya. All Rights Reserved.</p>
+                    <div class="legal-links">
+                        <a href="privacy.html">Privacy Policy</a>
+                        <a href="terms.html">Terms of Service</a>
+                    </div>
+                </div>
+            </div>
+        </footer>
+
+        <!-- WhatsApp Button -->
+        <a href="https://wa.me/1234567890?text=Hi%2C%20Dr.%20Muteti%2C%20I%20would%20like%20to%20book%20an%20appointment" class="whatsapp-btn" rel="noopener" aria-label="Chat with us on WhatsApp">
+            <i class="fab fa-whatsapp"></i>
+        </a>
+       
+        <!-- Back to Top Button -->
+        <button class="back-to-top" aria-label="Back to top">
+            <i class="fas fa-arrow-up"></i>
+        </button>
+
+        <!-- Schema.org Markup -->
+        <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "MedicalClinic",
+            "name": "OrthoCare+ Kenya",
+            "address": {
+                "@type": "PostalAddress",
+                "streetAddress": "123 Kenyatta Ave",
+                "addressLocality": "Nairobi",
+                "addressCountry": "KE",
+                "postalCode": "00100"
+            },
+            "telephone": "+254712345678",
+            "url": "https://orthocare.ke",
+            "description": "Advanced orthopedic care in Nairobi, restoring mobility and quality of life."
+        }
+        </script>
+
+        <!-- JavaScript -->
+        <script defer src="main.js"></script>
+        <script defer src="contact.js"></script>
+</body>
+</html>

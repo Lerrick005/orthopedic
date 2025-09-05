@@ -1,0 +1,471 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Frequently Asked Questions | OrthoCare+ Kenya</title>
+    <meta name="description" content="Find answers to common questions about orthopedic services, appointments, and insurance at our Nairobi-based clinic.">
+    <meta name="robots" content="index, follow">
+    <meta name="keywords" content="orthopedic care Kenya, Nairobi orthopedic clinic, joint replacement, physical therapy">
+
+    <!-- Favicon -->
+    <link rel="icon" href="assets/img/favicon.ico" type="image/x-icon">
+
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="main.css">
+    <link rel="stylesheet" href="faqs.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar" role="navigation" aria-label="Main navigation">
+                <a href="index.html" class="logo">
+                    <img src="logo.png" alt="OrthoCare+ Logo" loading="lazy" width="180" height="60">
+                </a>
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="results.html">Results</a></li>
+                    <li><a href="testimonials.html">Testimonials</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="appointment.html" class="nav-cta">Book Now</a></li>
+                </ul>
+                <button class="mobile-menu-btn" aria-label="Toggle mobile menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Frequently Asked Questions</h1>
+            <p>Answers to common questions about orthopedic care in Kenya</p>
+        </div>
+    </section>
+
+    <!-- FAQ Search Section -->
+    <section class="section">
+        <div class="container">
+            <div class="search-container">
+                <div class="search-box">
+                    <input type="text" id="faqSearch" placeholder="Search FAQs..." aria-label="Search FAQs">
+                    <button type="button" id="searchButton" aria-label="Search">
+                        <i class="fas fa-search"></i>
+                        <span class="sr-only">Search</span>
+                    </button>
+                </div>
+                <p class="search-help">Can't find your answer? <a href="contact.html">Contact us</a> or message us on <a href="https://wa.me/+254712345678">WhatsApp</a>.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Categories -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Browse by Category</h2>
+            </div>
+            <div class="category-grid">
+                <a href="#appointments" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h3>Appointments</h3>
+                    <p>Scheduling, preparation, and what to expect</p>
+                </a>
+                <a href="#billing" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-file-invoice-dollar"></i>
+                    </div>
+                    <h3>Billing & Insurance</h3>
+                    <p>Coverage, payments, and mobile money options</p>
+                </a>
+                <a href="#procedures" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-procedures"></i>
+                    </div>
+                    <h3>Procedures</h3>
+                    <p>About our treatments and surgeries</p>
+                </a>
+                <a href="#recovery" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Recovery</h3>
+                    <p>Post-treatment care and rehabilitation</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ Content -->
+    <section class="section" id="faqContent">
+        <div class="container">
+            <!-- Appointments Category -->
+            <div class="faq-category" id="appointments" role="region" aria-labelledby="appointments-title">
+                <h2 class="category-title" id="appointments-title">
+                    <i class="fas fa-calendar-check"></i>
+                    Appointments
+                </h2>
+                <div class="faq-accordion">
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="appointments-1">
+                            <span>How soon can I get an appointment?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="appointments-1">
+                            <p>We typically schedule new patients within 1-2 weeks. Urgent cases are seen within 24-48 hours. Book online via our <a href="appointment.html">scheduling system</a> or call/WhatsApp us at <a href="tel:+254712345678">+254 712 345 678</a>.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="appointments-2">
+                            <span>What should I bring to my first appointment?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="appointments-2">
+                            <p>Please bring:</p>
+                            <ul>
+                                <li>National ID or passport</li>
+                                <li>SHA card or private insurance details</li>
+                                <li>List of current medications</li>
+                                <li>Previous medical records or imaging</li>
+                                <li>Completed patient forms (downloadable from our site)</li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="appointments-3">
+                            <span>Do you offer virtual consultations?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="appointments-3">
+                            <p>Yes, we offer secure video consultations via Zoom or WhatsApp for follow-ups and initial assessments. Request a virtual visit when <a href="appointment.html">booking</a>.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="appointments-4">
+                            <span>What is your cancellation policy?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="appointments-4">
+                            <p>We require 24 hours’ notice for cancellations. Late cancellations may incur a small fee. Contact us via WhatsApp or call <a href="tel:+254712345678">+254 712 345 678</a> to reschedule.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Billing Category -->
+            <div class="faq-category" id="billing" role="region" aria-labelledby="billing-title">
+                <h2 class="category-title" id="billing-title">
+                    <i class="fas fa-file-invoice-dollar"></i>
+                    Billing & Insurance
+                </h2>
+                <div class="faq-accordion">
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="billing-1">
+                            <span>What insurance plans do you accept?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="billing-1">
+                            <p>We accept SHA and major private insurance plans, including:</p>
+                            <ul>
+                                <li>AAR Healthcare</li>
+                                <li>Jubilee Insurance</li>
+                                <li>CIC Insurance</li>
+                                <li>Britam</li>
+                                <li>Minet</li>
+                            </ul>
+                            <p>Contact us at <a href="tel:+254712345678">+254 712 345 678</a> to verify your coverage.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="billing-2">
+                            <span>What payment methods do you accept?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="billing-2">
+                            <p>We accept:</p>
+                            <ul>
+                                <li>M-Pesa (Paybill: 247247)</li>
+                                <li>Airtel Money</li>
+                                <li>Visa/MasterCard</li>
+                                <li>Cash</li>
+                                <li>SHA contributions</li>
+                            </ul>
+                            <p>Payments for copays or non-covered services are due at the time of visit.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="billing-3">
+                            <span>Do you offer payment plans?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="billing-3">
+                            <p>Yes, we offer flexible payment plans via M-Pesa or bank installments for larger balances. Contact our billing team at <a href="tel:+254712345678">+254 712 345 678</a>.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="billing-4">
+                            <span>Why was my claim denied by insurance?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="billing-4">
+                            <p>Common reasons include:</p>
+                            <ul>
+                                <li>Service not covered by SHA/private insurer</li>
+                                <li>Missing pre-authorization</li>
+                                <li>Policy limits reached</li>
+                                <li>Incorrect member details</li>
+                            </ul>
+                            <p>Our billing team will assist with appeals. Call <a href="tel:+254712345678">+254 712 345 678</a>.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Procedures Category -->
+            <div class="faq-category" id="procedures" role="region" aria-labelledby="procedures-title">
+                <h2 class="category-title" id="procedures-title">
+                    <i class="fas fa-procedures"></i>
+                    Procedures
+                </h2>
+                <div class="faq-accordion">
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="procedures-1">
+                            <span>What makes your surgical techniques different?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="procedures-1">
+                            <p>Our orthopedic surgeons use minimally invasive techniques for:</p>
+                            <ul>
+                                <li>Smaller incisions</li>
+                                <li>Reduced blood loss</li>
+                                <li>Faster recovery</li>
+                                <li>Less pain</li>
+                                <li>Lower infection risk</li>
+                            </ul>
+                            <p>We use advanced tools like robotic surgery for precision.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="procedures-2">
+                            <span>Are your procedures performed in Nairobi?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="procedures-2">
+                            <p>Yes, all procedures are performed at our state-of-the-art facility at 123 Kenyatta Ave, Nairobi, Kenya.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="procedures-3">
+                            <span>What types of joint replacements do you offer?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="procedures-3">
+                            <p>We specialize in:</p>
+                            <ul>
+                                <li>Knee replacement (total and partial)</li>
+                                <li>Hip replacement</li>
+                                <li>Shoulder replacement</li>
+                                <li>Ankle replacement</li>
+                            </ul>
+                            <p>Learn more on our <a href="services.html#joint-replacement">Services page</a>.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="procedures-4">
+                            <span>Do you offer non-surgical treatments?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="procedures-4">
+                            <p>Yes, we provide:</p>
+                            <ul>
+                                <li>Physical therapy</li>
+                                <li>Cortisone injections</li>
+                                <li>Platelet-rich plasma (PRP) therapy</li>
+                                <li>Bracing and orthotics</li>
+                            </ul>
+                            <p>Contact us to discuss options.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Recovery Category -->
+            <div class="faq-category" id="recovery" role="region" aria-labelledby="recovery-title">
+                <h2 class="category-title" id="recovery-title">
+                    <i class="fas fa-heartbeat"></i>
+                    Recovery
+                </h2>
+                <div class="faq-accordion">
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="recovery-1">
+                            <span>How long is the typical recovery period?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="recovery-1">
+                            <p>Recovery times vary:</p>
+                            <ul>
+                                <li><strong>Arthroscopic surgery:</strong> 2-6 weeks</li>
+                                <li><strong>Joint replacement:</strong> 3-6 months</li>
+                                <li><strong>Spinal surgery:</strong> 3-12 months</li>
+                                <li><strong>Fracture repair:</strong> 6-12 weeks</li>
+                            </ul>
+                            <p>Your surgeon will provide a tailored recovery plan.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="recovery-2">
+                            <span>Do you provide physical therapy?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="recovery-2">
+                            <p>Yes, we offer on-site physical therapy with certified therapists to support your recovery. Sessions can be scheduled via our <a href="appointment.html">booking system</a>.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="recovery-3">
+                            <span>What should I avoid during recovery?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="recovery-3">
+                            <p>Avoid:</p>
+                            <ul>
+                                <li>High-impact activities (e.g., running, jumping)</li>
+                                <li>Lifting heavy objects</li>
+                                <li>Twisting or bending excessively</li>
+                                <li>Skipping follow-up appointments</li>
+                            </ul>
+                            <p>Follow your surgeon’s specific instructions.</p>
+                        </div>
+                    </div>
+                    <div class="faq-item">
+                        <button class="faq-question" aria-expanded="false" aria-controls="recovery-4">
+                            <span>Can I drive after surgery?</span>
+                            <i class="fas fa-chevron-down"></i>
+                        </button>
+                        <div class="faq-answer" id="recovery-4">
+                            <p>Driving restrictions depend on the procedure:</p>
+                            <ul>
+                                <li><strong>Lower body surgery:</strong> 4-6 weeks</li>
+                                <li><strong>Upper body surgery:</strong> 2-4 weeks</li>
+                            </ul>
+                            <p>Consult your surgeon before resuming driving.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Still Have Questions Section -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="cta-box">
+                <h2>Still Have Questions?</h2>
+                <p>Contact our team via phone, WhatsApp, or book a consultation.</p>
+                <div class="cta-buttons">
+                    <a href="contact.html" class="btn btn-primary">Contact Us</a>
+                    <a href="appointment.html" class="btn btn-outline">Book a Consultation</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="logo.png" alt="OrthoCare+ Logo" width="180" class="footer-logo" loading="lazy">
+                    <p>Advanced orthopedic care with a personalized approach to restore your mobility and quality of life.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/orthocareplus" aria-label="Facebook" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/orthocareplus" aria-label="Instagram" rel="noopener"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/+254712345678" aria-label="WhatsApp" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.linkedin.com/company/orthocareplus" aria-label="LinkedIn" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Dr. Muteti</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="results.html">Before & After</a></li>
+                        <li><a href="testimonials.html">Patient Stories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="services.html#joint-replacement">Joint Replacement</a></li>
+                        <li><a href="services.html#spinal-surgery">Spinal Surgery</a></li>
+                        <li><a href="services.html#sports-medicine">Sports Medicine</a></li>
+                        <li><a href="services.html#trauma-care">Trauma Care</a></li>
+                        <li><a href="services.html#hand-surgery">Hand Surgery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Kenyatta Ave, Nairobi, Kenya</li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+254712345678">+254 712 345 678</a></li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:info@orthocare.ke">info@orthocare.ke</a></li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 8:00 AM - 5:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 OrthoCare+. All Rights Reserved.</p>
+                <div class="legal-links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/+254712345678?text=Hi%20Dr.%20Muteti,%20I%20would%20like%20to%20book%20an%20appointment" class="whatsapp-btn" rel="noopener" aria-label="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Schema.org Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MedicalClinic",
+        "name": "OrthoCare+ Kenya",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "123 Kenyatta Ave",
+            "addressLocality": "Nairobi",
+            "addressCountry": "KE",
+            "postalCode": "00100"
+        },
+        "telephone": "+254712345678",
+        "url": "https://www.orthocare.ke"
+    }
+    </script>
+
+    <!-- JavaScript -->
+    <script defer src="main.js"></script>
+    <script defer src="faqs.js"></script>
+</body>
+</html>

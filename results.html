@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Results | OrthoCare+ Kenya</title>
+    <meta name="description" content="Explore transformative before and after results from our orthopedic treatments at OrthoCare+ Kenya.">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="assets/img/favicon.ico" type="image/x-icon">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="robots" content="index, follow">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+    <!-- Lightbox CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/css/lightbox.min.css" integrity="sha512-ZKX+BvQihRJPA8CROKBhDNvoc2aDMOdAlcm7TUQY+35XYtrd3yh95QOOhsPDQY9QnKE0Wqag9y38OIgEvb88cA==" crossorigin="anonymous" referrerpolicy="no-referrer">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="main.css">
+    
+    <!-- Results CSS -->
+    <link rel="stylesheet" href="results.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <img src="logo.png" alt="OrthoCare+ Logo" width="180">
+                </a>
+                
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="results.html" class="active">Results</a></li>
+                    <li><a href="testimonials.html">Testimonials</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="appointment.html" class="nav-cta">Book Now</a></li>
+                </ul>
+                
+                <button class="mobile-menu-btn" aria-label="Toggle mobile menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Patient Results</h1>
+            <p>Real before and after outcomes from our treatments</p>
+        </div>
+    </section>
+
+    <!-- Results Gallery -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Before & After Gallery</h2>
+                <p>Discover the transformative results our patients have achieved with OrthoCare+ Kenya</p>
+            </div>
+            
+            <div class="results-filter">
+                <button class="filter-btn" data-filter="knee">Knee Replacements</button>
+                <button class="filter-btn" data-filter="hip">Hip Replacements</button>
+                <button class="filter-btn" data-filter="spine">Spinal Procedures</button>
+                <button class="filter-btn" data-filter="sports">Sports Injuries</button>
+            </div>
+            
+            <div class="results-grid" id="resultsGrid">
+                <!-- Result 1: Knee Replacement (Before) -->
+                <div class="result-item" data-category="knee">
+                    <a href="assets/img/results/knee-replacement-before-1.jpg" data-lightbox="knee-result-1" data-title="Knee Replacement - Before Surgery">
+                        <img src="before.jpg" alt="Knee Replacement Before Surgery">
+                        <div class="result-overlay">
+                            <span>Before Surgery</span>
+                        </div>
+                    </a>
+                    <div class="result-caption">
+                        Knee Replacement: Severe osteoarthritis before surgery
+                    </div>
+                </div>
+                <!-- Result 1: Knee Replacement (After) -->
+                <div class="result-item" data-category="knee">
+                    <a href="assets/img/results/knee-replacement-after-1.jpg" data-lightbox="knee-result-1" data-title="Knee Replacement - 6 Months Post-Op">
+                        <img src="after.jpg" alt="Knee Replacement 6 Months Post-Op">
+                        <div class="result-overlay">
+                            <span>6 Months Post-Op</span>
+                        </div>
+                    </a>
+                    <div class="result-caption">
+                        Knee Replacement: Restored full mobility
+                    </div>
+                </div>
+                
+                <!-- Result 2: Hip Replacement (Before) -->
+                <div class="result-item" data-category="hip">
+                    <a href="assets/img/results/hip-replacement-before-1.jpg" data-lightbox="hip-result-1" data-title="Hip Replacement - Before Surgery">
+                        <img src="hip1.jpg" alt="Hip Replacement Before Surgery">
+                        <div class="result-overlay">
+                            <span>Before Surgery</span>
+                        </div>
+                    </a>
+                    <div class="result-caption">
+                        Hip Replacement: Limited mobility before surgery
+                    </div>
+                </div>
+                <!-- Result 2: Hip Replacement (After) -->
+                <div class="result-item" data-category="hip">
+                    <a href="assets/img/results/hip-replacement-after-1.jpg" data-lightbox="hip-result-1" data-title="Hip Replacement - 3 Months Post-Op">
+                        <img src="hip2.jpg" alt="Hip Replacement 3 Months Post-Op">
+                        <div class="result-overlay">
+                            <span>3 Months Post-Op</span>
+                        </div>
+                    </a>
+                    <div class="result-caption">
+                        Hip Replacement: Improved range of motion and pain-free walking
+                    </div>
+                </div>
+                
+                <!-- Result 3: Spinal Procedure (Before) -->
+                <div class="result-item" data-category="spine">
+                    <a href="assets/img/results/spinal-procedure-before-1.jpg" data-lightbox="spine-result-1" data-title="Spinal Procedure - Before Surgery">
+                        <img src="spinal.jpg" alt="Spinal Procedure Before Surgery">
+                        <div class="result-overlay">
+                            <span>Before Surgery</span>
+                        </div>
+                    </a>
+                    <div class="result-caption">
+                        Spinal Procedure: Chronic back pain before surgery
+                    </div>
+                </div>
+                <!-- Result 3: Spinal Procedure (After) -->
+                <div class="result-item" data-category="spine">
+                    <a href="assets/img/results/spinal-procedure-after-1.jpg" data-lightbox="spine-result-1" data-title="Spinal Procedure - 4 Months Post-Op">
+                        <img src="assets/img/results/spinal-procedure-after-thumb-1.jpg" alt="Spinal Procedure 4 Months Post-Op">
+                        <div class="result-overlay">
+                            <span>4 Months Post-Op</span>
+                        </div>
+                    </a>
+                    <div class="result-caption">
+                        Spinal Procedure: Corrected posture and pain relief
+                    </div>
+                </div>
+                
+                <!-- Result 4: Sports Injury (Before) -->
+                <div class="result-item" data-category="sports">
+                    <a href="assets/img/results/sports-injury-before-1.jpg" data-lightbox="sports-result-1" data-title="Sports Injury - Before Treatment">
+                        <img src="assets/img/results/sports-injury-before-thumb-1.jpg" alt="Sports Injury Before Treatment">
+                        <div class="result-overlay">
+                            <span>Before Treatment</span>
+                        </div>
+                    </a>
+                    <div class="result-caption">
+                        Sports Injury: Knee instability before ACL reconstruction
+                    </div>
+                </div>
+                <!-- Result 4: Sports Injury (After) -->
+                <div class="result-item" data-category="sports">
+                    <a href="assets/img/results/sports-injury-after-1.jpg" data-lightbox="sports-result-1" data-title="Sports Injury - 2 Months Post-Treatment">
+                        <img src="assets/img/results/sports-injury-after-thumb-1.jpg" alt="Sports Injury 2 Months Post-Treatment">
+                        <div class="result-overlay">
+                            <span>2 Months Post-Treatment</span>
+                        </div>
+                    </a>
+                    <div class="result-caption">
+                        Sports Injury: Full knee function restored
+                    </div>
+                </div>
+                
+                <!-- Result 5: Knee Replacement (Before) -->
+                <div class="result-item" data-category="knee">
+                    <a href="assets/img/results/knee-replacement-before-2.jpg" data-lightbox="knee-result-2" data-title="Knee Replacement - Before Surgery">
+                        <img src="assets/img/results/knee-replacement-before-thumb-2.jpg" alt="Knee Replacement Before Surgery">
+                        <div class="result-overlay">
+                            <span>Before Surgery</span>
+                        </div>
+                    </a>
+                    <div class="result-caption">
+                        Knee Replacement: Joint stiffness before surgery
+                    </div>
+                </div>
+                <!-- Result 5: Knee Replacement (After) -->
+                <div class="result-item" data-category="knee">
+                    <a href="assets/img/results/knee-replacement-after-2.jpg" data-lightbox="knee-result-2" data-title="Knee Replacement - 6 Months Post-Op">
+                        <img src="assets/img/results/knee-replacement-after-thumb-2.jpg" alt="Knee Replacement 6 Months Post-Op">
+                        <div class="result-overlay">
+                            <span>6 Months Post-Op</span>
+                        </div>
+                    </a>
+                    <div class="result-caption">
+                        Knee Replacement: Enhanced mobility for active lifestyle
+                    </div>
+                </div>
+                
+                <!-- Result 6: Hip Replacement (Before) -->
+                <div class="result-item" data-category="hip">
+                    <a href="assets/img/results/hip-replacement-before-2.jpg" data-lightbox="hip-result-2" data-title="Hip Replacement - Before Surgery">
+                        <img src="assets/img/results/hip-replacement-before-thumb-2.jpg" alt="Hip Replacement Before Surgery">
+                        <div class="result-overlay">
+                            <span>Before Surgery</span>
+                        </div>
+                    </a>
+                    <div class="result-caption">
+                        Hip Replacement: Painful mobility before surgery
+                    </div>
+                </div>
+                <!-- Result 6: Hip Replacement (After) -->
+                <div class="result-item" data-category="hip">
+                    <a href="assets/img/results/hip-replacement-after-2.jpg" data-lightbox="hip-result-2" data-title="Hip Replacement - 3 Months Post-Op">
+                        <img src="assets/img/results/hip-replacement-after-thumb-2.jpg" alt="Hip Replacement 3 Months Post-Op">
+                        <div class="result-overlay">
+                            <span>3 Months Post-Op</span>
+                        </div>
+                    </a>
+                    <div class="result-caption">
+                        Hip Replacement: Restored function for daily activities
+                    </div>
+                </div>
+            </div>
+            
+            <div class="results-disclaimer">
+                <p><strong>Disclaimer:</strong> Individual results may vary. These images represent typical outcomes but are not a guarantee. All patients shown provided consent for use of their photos.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section bg-primary text-white">
+        <div class="container">
+            <div class="flex-row">
+                <div class="flex-col">
+                    <h2>Ready to Start Your Recovery Journey?</h2>
+                    <p>Contact us today to schedule your consultation</p>
+                </div>
+                <div class="flex-col">
+                    <div class="cta-buttons">
+                        <a href="appointment.html" class="btn btn-light">Book Appointment</a>
+                        <a href="tel:+254712345678" class="btn btn-outline-light">Call Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="logo.png" alt="OrthoCare+ Logo" width="180" class="footer-logo">
+                    <p>Advanced orthopedic care with a personalized approach to restore your mobility and quality of life.</p>
+                    
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/orthocareplus" aria-label="Facebook" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/orthocareplus" aria-label="Instagram" rel="noopener"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/+254712345678" aria-label="WhatsApp" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.linkedin.com/company/orthocareplus" aria-label="LinkedIn" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Dr. Muteti</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="results.html">Before & After</a></li>
+                        <li><a href="testimonials.html">Patient Stories</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="services.html#joint-replacement">Joint Replacement</a></li>
+                        <li><a href="services.html#spinal-surgery">Spinal Surgery</a></li>
+                        <li><a href="services.html#sports-medicine">Sports Medicine</a></li>
+                        <li><a href="services.html#trauma-care">Trauma Care</a></li>
+                        <li><a href="services.html#hand-surgery">Hand Surgery</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Kenyatta Ave, Nairobi, Kenya</li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+254712345678">+254 712 345 678</a></li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:info@orthocare.ke">info@orthocare.ke</a></li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 8:00 AM - 5:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 OrthoCare+. All Rights Reserved.</p>
+                <div class="legal-links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/+254712345678?text=Hi%20Dr.%20Muteti,%20I%20would%20like%20to%20book%20an%20appointment" class="whatsapp-btn" aria-label="Chat with us on WhatsApp" rel="noopener">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script defer src="https://cdnjs.cloudflare.com/ajax/libs/lightbox2/2.11.3/js/lightbox.min.js" integrity="sha512-k2GFCTbp9rQU412BStrcD/rlwv1PYec9SNrkbQlo6RZCf75l6KcC3Uwjo9o6v5OgvSPmzS2wEQfcIdoZ9S7y2uw==" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+    <script defer src="results.js"></script>
+</body>
+</html>

@@ -1,0 +1,294 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Patient Testimonials | Advanced Orthopedic Care</title>
+    <meta name="description" content="Read real patient experiences and share your own story about our orthopedic care.">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="assets/img/favicon.ico" type="image/x-icon">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="robots" content="index, follow">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="main.css">
+    
+    <!-- Testimonials CSS -->
+    <link rel="stylesheet" href="testimonials.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <a href="index.html" class="logo">
+                    <img src="logo.png" alt="OrthoCare+ Logo" width="180">
+                </a>
+                
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html">Services</a></li>
+                    <li><a href="results.html">Results</a></li>
+                    <li><a href="testimonials.html" class="active">Testimonials</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="appointment.html" class="nav-cta">Book Now</a></li>
+                </ul>
+                
+                <button class="mobile-menu-btn">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Patient Testimonials</h1>
+            <p>Real stories from our patients about their experiences</p>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="section testimonials-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>What Our Patients Say</h2>
+                <p>Hear from those who've regained their mobility with our help</p>
+            </div>
+            
+            <!-- Testimonials Grid -->
+            <div class="testimonials-grid" id="testimonialsContainer">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"After my knee replacement, I was back to hiking in 3 months. Dr. Muteti's team provided exceptional care throughout my recovery journey."</p>
+                    <div class="patient-info">
+                        <img src="patient1.jpg" alt="Sarah Johnson" class="patient-photo">
+                        <div>
+                            <h4>Sarah Johnson</h4>
+                            <p>Knee Replacement Patient</p>
+                            <p class="testimonial-date">June 15, 2023</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 2 -->
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"The spinal decompression surgery eliminated years of chronic pain. The minimally invasive technique meant I was home the next day."</p>
+                    <div class="patient-info">
+                        <img src="patient2.jpg" alt="Michael Chen" class="patient-photo">
+                        <div>
+                            <h4>Michael Chen</h4>
+                            <p>Spinal Surgery Patient</p>
+                            <p class="testimonial-date">May 3, 2023</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Testimonial 3 -->
+                <div class="testimonial-card">
+                    <div class="rating">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">"As a professional athlete, my ACL repair needed to be perfect. 9 months post-op, I'm competing at 100% thanks to their sports medicine program."</p>
+                    <div class="patient-info">
+                        <img src="patient3.jpg" alt="Emily Rodriguez" class="patient-photo">
+                        <div>
+                            <h4>Emily Rodriguez</h4>
+                            <p>Sports Injury Patient</p>
+                            <p class="testimonial-date">April 22, 2023</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Load More Button -->
+            <div class="text-center mt-4">
+                <button id="loadMoreBtn" class="btn btn-outline">Load More Testimonials</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Submit Testimonial Section -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Share Your Experience</h2>
+                <p>We value your feedback and would love to hear about your journey</p>
+            </div>
+            
+            <div class="form-container">
+                <form id="testimonialForm">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name*</label>
+                            <input type="text" id="name" name="name" class="form-control" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email*</label>
+                            <input type="email" id="email" name="email" class="form-control" required>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="treatment">Treatment Received*</label>
+                        <input type="text" id="treatment" name="treatment" class="form-control" required>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label>Your Rating*</label>
+                        <div class="rating-input">
+                            <input type="radio" id="star5" name="rating" value="5">
+                            <label for="star5"><i class="fas fa-star"></i></label>
+                            <input type="radio" id="star4" name="rating" value="4">
+                            <label for="star4"><i class="fas fa-star"></i></label>
+                            <input type="radio" id="star3" name="rating" value="3">
+                            <label for="star3"><i class="fas fa-star"></i></label>
+                            <input type="radio" id="star2" name="rating" value="2">
+                            <label for="star2"><i class="fas fa-star"></i></label>
+                            <input type="radio" id="star1" name="rating" value="1">
+                            <label for="star1"><i class="fas fa-star"></i></label>
+                        </div>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="testimonial">Your Testimonial*</label>
+                        <textarea id="testimonial" name="testimonial" class="form-control" rows="5" required></textarea>
+                    </div>
+                    
+                    <div class="form-group">
+                        <label for="photo">Upload Photo (Optional)</label>
+                        <input type="file" id="photo" name="photo" class="form-control" accept="image/*">
+                    </div>
+                    
+                    <div class="form-group form-check">
+                        <input type="checkbox" id="consent" name="consent" class="form-check-input" required>
+                        <label for="consent" class="form-check-label">I consent to having my testimonial displayed on the website*</label>
+                    </div>
+                    
+                    <button type="submit" class="btn btn-primary">Submit Testimonial</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section bg-primary text-white">
+        <div class="container">
+            <div class="flex-row">
+                <div class="flex-col">
+                    <h2>Ready to Start Your Recovery Journey?</h2>
+                    <p>Contact us today to schedule your consultation</p>
+                </div>
+                <div class="flex-col">
+                    <div class="cta-buttons">
+                        <a href="appointment.html" class="btn btn-light">Book Appointment</a>
+                        <a href="tel:+1234567890" class="btn btn-outline-light">Call Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="logo.png" alt="OrthoCare+ Logo" width="180" class="footer-logo">
+                    <p>Advanced orthopedic care with a personalized approach to restore your mobility and quality of life.</p>
+                    
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/orthocareplus" aria-label="Facebook" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/orthocareplus" aria-label="Instagram" rel="noopener"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/1234567890" aria-label="WhatsApp" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.linkedin.com/company/orthocareplus" aria-label="LinkedIn" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Dr. Muteti</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="results.html">Before & After</a></li>
+                        <li><a href="testimonials.html">Patient Stories</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="services.html#joint-replacement">Joint Replacement</a></li>
+                        <li><a href="services.html#spinal-surgery">Spinal Surgery</a></li>
+                        <li><a href="services.html#sports-medicine">Sports Medicine</a></li>
+                        <li><a href="services.html#trauma-care">Trauma Care</a></li>
+                        <li><a href="services.html#hand-surgery">Hand Surgery</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Medical Center Drive, Suite 456</li>
+                        <li><i class="fas fa-phone"></i> (123) 456-7890</li>
+                        <li><i class="fas fa-envelope"></i> info@orthocareclinic.com</li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 8:00 AM - 5:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2023 OrthoCare+. All Rights Reserved.</p>
+                <div class="legal-links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/1234567890?text=Hi%20Dr.%20Muteti,%20I%20would%20like%20to%20book%20an%20appointment" class="whatsapp-btn" aria-label="Chat with us on WhatsApp" rel="noopener">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="main.js"></script>
+    <script src="testimonials.js"></script>
+</body>
+</html>

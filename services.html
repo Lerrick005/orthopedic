@@ -1,0 +1,360 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Services | OrthoCare+ Kenya</title>
+    <meta name="description" content="Comprehensive orthopedic services for joint pain, sports injuries, and mobility restoration in Nairobi, Kenya.">
+    
+    <!-- Favicon -->
+    <link rel="icon" href="assets/img/favicon.webp" type="image/webp">
+    
+    <!-- SEO Meta Tags -->
+    <meta name="robots" content="index, follow">
+    
+    <!-- Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;700&family=Inter:wght@400;500&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+    
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw==" crossorigin="anonymous">
+    
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="main.css">
+    
+    <!-- Services CSS -->
+    <link rel="stylesheet" href="services.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar" role="navigation" aria-label="Main navigation">
+                <a href="index.html" class="logo">
+                    <img src="logo.png" alt="OrthoCare+ Kenya Logo" loading="lazy" width="180" height="60">
+                </a>
+                
+                <ul class="nav-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="services.html" class="active">Services</a></li>
+                    <li><a href="results.html">Results</a></li>
+                    <li><a href="testimonials.html">Testimonials</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="appointment.html" class="nav-cta">Book Now</a></li>
+                </ul>
+                
+                <button class="mobile-menu-btn" aria-label="Toggle mobile menu">
+                    <i class="fas fa-bars"></i>
+                </button>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Page Header -->
+    <section class="page-header">
+        <div class="container">
+            <h1>Our Services</h1>
+            <p>Comprehensive orthopedic solutions for all ages and conditions in Nairobi</p>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Specialized Orthopedic Treatments</h2>
+                <p>We offer a full range of surgical and non-surgical options</p>
+            </div>
+            
+            <div class="services-accordion" id="servicesAccordion">
+                <!-- Service 1 -->
+                <div class="accordion-item" id="joint-replacement">
+                    <button class="accordion-header" aria-expanded="false" aria-controls="joint-replacement-content">
+                        <div class="accordion-icon">
+                            <i class="fas fa-bone"></i>
+                        </div>
+                        <h3>Joint Replacement</h3>
+                        <i class="fas fa-chevron-down accordion-arrow"></i>
+                    </button>
+                    <div class="accordion-content" id="joint-replacement-content">
+                        <div class="flex-row">
+                            <div class="flex-col">
+                                <p>Our joint replacement procedures use the latest prosthetic technologies to restore mobility and reduce pain. We specialize in minimally invasive approaches that promote faster recovery.</p>
+                                <ul class="service-features">
+                                    <li><i class="fas fa-check-circle"></i> Hip Replacement</li>
+                                    <li><i class="fas fa-check-circle"></i> Knee Replacement</li>
+                                    <li><i class="fas fa-check-circle"></i> Shoulder Replacement</li>
+                                    <li><i class="fas fa-check-circle"></i> Partial Joint Replacement</li>
+                                    <li><i class="fas fa-check-circle"></i> Revision Surgery</li>
+                                </ul>
+                            </div>
+                            <div class="flex-col">
+                                <img src="joint replacement.jpg" alt="Joint Replacement" class="rounded-img shadow" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service 2 -->
+                <div class="accordion-item" id="spinal-surgery">
+                    <button class="accordion-header" aria-expanded="false" aria-controls="spinal-surgery-content">
+                        <div class="accordion-icon">
+                            <i class="fas fa-wheelchair"></i>
+                        </div>
+                        <h3>Spinal Surgery</h3>
+                        <i class="fas fa-chevron-down accordion-arrow"></i>
+                    </button>
+                    <div class="accordion-content" id="spinal-surgery-content">
+                        <div class="flex-row">
+                            <div class="flex-col">
+                                <p>Our spinal specialists provide advanced surgical solutions for back and neck pain, using techniques that minimize tissue damage and promote quicker recovery.</p>
+                                <ul class="service-features">
+                                    <li><i class="fas fa-check-circle"></i> Discectomy</li>
+                                    <li><i class="fas fa-check-circle"></i> Spinal Fusion</li>
+                                    <li><i class="fas fa-check-circle"></i> Laminectomy</li>
+                                    <li><i class="fas fa-check-circle"></i> Scoliosis Correction</li>
+                                    <li><i class="fas fa-check-circle"></i> Artificial Disc Replacement</li>
+                                </ul>
+                            </div>
+                            <div class="flex-col">
+                                <img src="spinal surgery.jpg" alt="Spinal Surgery" class="rounded-img shadow" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service 3 -->
+                <div class="accordion-item" id="sports-medicine">
+                    <button class="accordion-header" aria-expanded="false" aria-controls="sports-medicine-content">
+                        <div class="accordion-icon">
+                            <i class="fas fa-running"></i>
+                        </div>
+                        <h3>Sports Medicine</h3>
+                        <i class="fas fa-chevron-down accordion-arrow"></i>
+                    </button>
+                    <div class="accordion-content" id="sports-medicine-content">
+                        <div class="flex-row">
+                            <div class="flex-col">
+                                <p>Our sports medicine program helps athletes recover from injuries and return to peak performance with customized treatment plans.</p>
+                                <ul class="service-features">
+                                    <li><i class="fas fa-check-circle"></i> ACL Reconstruction</li>
+                                    <li><i class="fas fa-check-circle"></i> Meniscus Repair</li>
+                                    <li><i class="fas fa-check-circle"></i> Rotator Cuff Repair</li>
+                                    <li><i class="fas fa-check-circle"></i> Arthroscopic Surgery</li>
+                                    <li><i class="fas fa-check-circle"></i> Tendon Repair</li>
+                                </ul>
+                            </div>
+                            <div class="flex-col">
+                                <img src="sports medicine.jpg" alt="Sports Medicine" class="rounded-img shadow" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service 4 -->
+                <div class="accordion-item" id="trauma-care">
+                    <button class="accordion-header" aria-expanded="false" aria-controls="trauma-care-content">
+                        <div class="accordion-icon">
+                            <i class="fas fa-ambulance"></i>
+                        </div>
+                        <h3>Trauma Care</h3>
+                        <i class="fas fa-chevron-down accordion-arrow"></i>
+                    </button>
+                    <div class="accordion-content" id="trauma-care-content">
+                        <div class="flex-row">
+                            <div class="flex-col">
+                                <p>Our trauma care services provide immediate and comprehensive treatment for acute orthopedic injuries.</p>
+                                <ul class="service-features">
+                                    <li><i class="fas fa-check-circle"></i> Fracture Repair</li>
+                                    <li><i class="fas fa-check-circle"></i> Dislocation Treatment</li>
+                                    <li><i class="fas fa-check-circle"></i> Soft Tissue Repair</li>
+                                    <li><i class="fas fa-check-circle"></i> Emergency Surgery</li>
+                                    <li><i class="fas fa-check-circle"></i> Post-Trauma Rehabilitation</li>
+                                </ul>
+                            </div>
+                            <div class="flex-col">
+                                <img src="trauma1.jpg" alt="Trauma Care" class="rounded-img shadow" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Service 5 -->
+                <div class="accordion-item" id="hand-surgery">
+                    <button class="accordion-header" aria-expanded="false" aria-controls="hand-surgery-content">
+                        <div class="accordion-icon">
+                            <i class="fas fa-hand-holding-medical"></i>
+                        </div>
+                        <h3>Hand Surgery</h3>
+                        <i class="fas fa-chevron-down accordion-arrow"></i>
+                    </button>
+                    <div class="accordion-content" id="hand-surgery-content">
+                        <div class="flex-row">
+                            <div class="flex-col">
+                                <p>Specialized surgical procedures to restore function and relieve pain in the hands and wrists.</p>
+                                <ul class="service-features">
+                                    <li><i class="fas fa-check-circle"></i> Carpal Tunnel Release</li>
+                                    <li><i class="fas fa-check-circle"></i> Trigger Finger Treatment</li>
+                                    <li><i class="fas fa-check-circle"></i> Tendon Repair</li>
+                                    <li><i class="fas fa-check-circle"></i> Arthritis Surgery</li>
+                                    <li><i class="fas fa-check-circle"></i> Nerve Repair</li>
+                                </ul>
+                            </div>
+                            <div class="flex-col">
+                                <img src="hand surgery.jpg" alt="Hand Surgery" class="rounded-img shadow" loading="lazy">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Non-Surgical Treatments -->
+    <section class="section bg-light">
+        <div class="container">
+            <div class="section-header">
+                <h2>Non-Surgical Treatments</h2>
+                <p>Comprehensive conservative care options</p>
+            </div>
+            
+            <div class="services-grid">
+                <!-- Treatment 1 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-syringe"></i>
+                    </div>
+                    <h3>Injections</h3>
+                    <p>Steroid injections, viscosupplementation, and PRP therapy to reduce pain and inflammation.</p>
+                    <a href="contact.html" class="btn btn-outline" style="margin-top: 15px;">Learn More</a>
+                </div>
+                
+                <!-- Treatment 2 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-hand-holding-heart"></i>
+                    </div>
+                    <h3>Physical Therapy</h3>
+                    <p>Customized rehabilitation programs to restore strength, flexibility, and function.</p>
+                    <a href="contact.html" class="btn btn-outline" style="margin-top: 15px;">Learn More</a>
+                </div>
+                
+                <!-- Treatment 3 -->
+                <div class="service-card">
+                    <div class="service-icon">
+                        <i class="fas fa-braille"></i>
+                    </div>
+                    <h3>Regenerative Medicine</h3>
+                    <p>Stem cell therapy and platelet-rich plasma treatments to promote healing.</p>
+                    <a href="contact.html" class="btn btn-outline" style="margin-top: 15px;">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="section cta-section bg-primary text-white">
+        <div class="container">
+            <div class="flex-row">
+                <div class="flex-col">
+                    <h2>Ready to Start Your Recovery Journey?</h2>
+                    <p>Contact us today to schedule your consultation in Nairobi</p>
+                </div>
+                <div class="flex-col">
+                    <div class="cta-buttons">
+                        <a href="appointment.html" class="btn btn-light">Book Appointment</a>
+                        <a href="tel:+254712345678" class="btn btn-outline-light">Call Now</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-col">
+                    <img src="logo.png" alt="OrthoCare+ Kenya Logo" loading="lazy" width="180" height="60" class="footer-logo">
+                    <p>Advanced orthopedic care in Nairobi, restoring mobility and quality of life.</p>
+                    <div class="social-links">
+                        <a href="https://www.facebook.com/orthocareplus" aria-label="Facebook" rel="noopener"><i class="fab fa-facebook-f"></i></a>
+                        <a href="https://www.instagram.com/orthocareplus" aria-label="Instagram" rel="noopener"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/1234567890" aria-label="WhatsApp" rel="noopener"><i class="fab fa-whatsapp"></i></a>
+                        <a href="https://www.linkedin.com/company/orthocareplus" aria-label="LinkedIn" rel="noopener"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-col">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Dr. Muteti</a></li>
+                        <li><a href="services.html">Our Services</a></li>
+                        <li><a href="results.html">Before & After</a></li>
+                        <li><a href="testimonials.html">Patient Stories</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Services</h3>
+                    <ul>
+                        <li><a href="services.html#joint-replacement">Joint Replacement</a></li>
+                        <li><a href="services.html#spinal-surgery">Spinal Surgery</a></li>
+                        <li><a href="services.html#sports-medicine">Sports Medicine</a></li>
+                        <li><a href="services.html#trauma-care">Trauma Care</a></li>
+                        <li><a href="services.html#hand-surgery">Hand Surgery</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col">
+                    <h3>Contact Us</h3>
+                    <ul class="contact-info">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Kenyatta Ave, Nairobi, Kenya</li>
+                        <li><i class="fas fa-phone"></i> <a href="tel:+254712345678">+254 712 345 678</a></li>
+                        <li><i class="fas fa-envelope"></i> <a href="mailto:info@orthocare.ke">info@orthocare.ke</a></li>
+                        <li><i class="fas fa-clock"></i> Mon-Fri: 8:00 AM - 5:00 PM</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 OrthoCare+ Kenya. All Rights Reserved.</p>
+                <div class="legal-links">
+                    <a href="privacy.html">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WhatsApp Button -->
+    <a href="https://wa.me/1234567890?text=Hi%2C%20Dr.%20Muteti%2C%20I%20would%20like%20to%20book%20an%20appointment" class="whatsapp-btn" rel="noopener" aria-label="Chat with us on WhatsApp">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+    
+    <!-- Back to Top Button -->
+    <button class="back-to-top" aria-label="Back to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- Schema.org Markup -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "MedicalClinic",
+        "name": "OrthoCare+ Kenya",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "123 Kenyatta Ave",
+            "addressLocality": "Nairobi",
+            "addressCountry": "KE",
+            "postalCode": "00100"
+        },
+        "telephone": "+254712345678",
+        "url": "https://orthocare.ke",
+        "description": "Comprehensive orthopedic services for joint pain, sports injuries, and mobility restoration in Nairobi, Kenya."
+    }
+    </script>
+
+    <!-- JavaScript -->
+    <script defer src="main.js"></script>
+    <script defer src="services.js"></script>
+</body>
+</html>
